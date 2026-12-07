@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20SY0--701-C8202F?style=flat-square&logo=comptia&logoColor=white" alt="Security+"/>
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20SY0--701-C8202F?style=flat-square" alt="Security+"/>
   <img src="https://img.shields.io/badge/MACC%202026-%2362%20%2F%201068-gold?style=flat-square&logo=hackthebox&logoColor=black" alt="MACC 2026"/>
   <img src="https://img.shields.io/badge/TryHackMe-SOC%20L1%20%C2%B7%20AI%20Security-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
   <img src="https://img.shields.io/badge/Disponible-PFE%20f%C3%A9v.%202027-00ff9c?style=flat-square" alt="Disponible"/>
@@ -28,9 +28,11 @@
 
 ```yaml
 nom:          Salma Bender
-formation:    Cycle Ingénieur Sécurité IT, 5ᵉ année · FST Marrakech (Université Cadi Ayyad)
-spécialité:   Blue Team · SOC / SIEM · Threat Intelligence · SOAR · IA pour la détection
-expérience:   [ "PFA SOC — Al Barid Bank, DRSSI Rabat (2026)", "Stage SOC — Groupe OCP, Khouribga (2025)" ]
+formation:    Ingénieur Sécurité IT, 5ᵉ année · FST Marrakech (UCA)
+spécialité:   Blue Team · SOC / SIEM · CTI · SOAR · IA pour la détection
+expérience:
+  - PFA SOC — Al Barid Bank, DRSSI Rabat (2026)
+  - Stage SOC — Groupe OCP, Khouribga (2025)
 certifiée:    CompTIA Security+ (SY0-701)
 recherche:    Stage PFE de 6 mois à partir de février 2027 — partout au Maroc
 devise:       "Simuler l'attaque pour mieux construire la défense."
