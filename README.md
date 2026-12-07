@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://salma-bender.github.io"><img src="https://img.shields.io/badge/Portfolio-salma--bender.github.io-0b8f5a?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/salma-bender-1b3842321"><img src="https://img.shields.io/badge/LinkedIn-Salma%20Bender-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:salmabenderpro@gmail.com"><img src="https://img.shields.io/badge/Email-Me%20contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://salma-bender.github.io"><img src="assets/badges/portfolio.svg" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/salma-bender-1b3842321"><img src="assets/badges/linkedin.svg" alt="LinkedIn"/></a>
+  <a href="mailto:salmabenderpro@gmail.com"><img src="assets/badges/email.svg" alt="Email"/></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20SY0--701-C8202F?style=flat-square" alt="Security+"/>
-  <img src="https://img.shields.io/badge/MACC%202026-%2362%20%2F%201068-gold?style=flat-square&logo=hackthebox&logoColor=black" alt="MACC 2026"/>
-  <img src="https://img.shields.io/badge/TryHackMe-SOC%20L1%20%C2%B7%20AI%20Security-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
-  <img src="https://img.shields.io/badge/Disponible-Stage%20PFE%20%C2%B7%20F%C3%A9vrier%202027-0b8f5a?style=flat-square&logo=checkmarx&logoColor=white" alt="Disponible : stage PFE février 2027"/>
+  <img src="assets/badges/comptia.svg" alt="Security+"/>
+  <img src="assets/badges/macc2026.svg" alt="MACC 2026"/>
+  <img src="assets/badges/tryhackme.svg" alt="TryHackMe"/>
+  <img src="assets/badges/disponible.svg" alt="Disponible : stage PFE février 2027"/>
 </p>
 
 ---
@@ -47,8 +47,8 @@ devise:       "Simuler l'attaque pour mieux construire la défense."
 <td width="50%" valign="top">
 
 ### 🧠 [WAF + XDR + IA contre l'évasion](https://github.com/Salma-bender/waf-xdr-ai-evasion)
-![Statut](https://img.shields.io/badge/9%2F9%20phases-termin%C3%A9-00ff9c?style=flat-square)
-![Python](https://img.shields.io/badge/Python-ML-3776AB?style=flat-square&logo=python&logoColor=white)
+![Statut](assets/badges/phases.svg)
+![Python](assets/badges/python.svg)
 
 Le WAF bloque l'attaque connue, **l'IA rattrape l'évasion**, un **LLM génère la règle ModSecurity**, l'analyste la valide depuis le dashboard, et elle est appliquée automatiquement sur le WAF.
 
@@ -64,8 +64,8 @@ Le WAF bloque l'attaque connue, **l'IA rattrape l'évasion**, un **LLM génère 
 <td width="50%" valign="top">
 
 ### 🛰️ [Plateforme SOC : SIEM + CTI + SOAR](https://github.com/Salma-bender/soc-platform-siem-cti-soar)
-![PFA](https://img.shields.io/badge/PFA-Al%20Barid%20Bank-0b3d2e?style=flat-square)
-![MTTR](https://img.shields.io/badge/MTTR-49%20s-00ff9c?style=flat-square)
+![PFA](assets/badges/pfa.svg)
+![MTTR](assets/badges/mttr.svg)
 
 Wazuh, MISP, TheHive + Cortex + Shuffle sous Docker, **7 règles mappées MITRE ATT&CK**.
 
