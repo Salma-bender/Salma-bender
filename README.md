@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://salma-bender.github.io"><img src="https://img.shields.io/badge/Portfolio-salma--bender.github.io-00ff9c?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio"/></a>
+  <a href="https://salma-bender.github.io"><img src="https://img.shields.io/badge/Portfolio-salma--bender.github.io-0b8f5a?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/salma-bender-1b3842321"><img src="https://img.shields.io/badge/LinkedIn-Salma%20Bender-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:salmabenderpro@gmail.com"><img src="https://img.shields.io/badge/Email-Me%20contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/CompTIA-Security%2B%20SY0--701-C8202F?style=flat-square" alt="Security+"/>
   <img src="https://img.shields.io/badge/MACC%202026-%2362%20%2F%201068-gold?style=flat-square&logo=hackthebox&logoColor=black" alt="MACC 2026"/>
   <img src="https://img.shields.io/badge/TryHackMe-SOC%20L1%20%C2%B7%20AI%20Security-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
-  <img src="https://img.shields.io/badge/Disponible-PFE%20f%C3%A9v.%202027-00ff9c?style=flat-square" alt="Disponible"/>
+  <img src="https://img.shields.io/badge/Disponible-Stage%20PFE%20%C2%B7%20F%C3%A9vrier%202027-0b8f5a?style=flat-square&logo=checkmarx&logoColor=white" alt="Disponible : stage PFE février 2027"/>
 </p>
 
 ---
